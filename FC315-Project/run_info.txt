@@ -1,0 +1,7 @@
+textstat 0.7.13
+pandas 3.1.2
+matplotlib 3.11.2
+openpyxl 3.1.5
+python 3.12.10
+words_per_minute 238
+headline_text raw

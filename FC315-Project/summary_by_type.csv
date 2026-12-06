@@ -1,0 +1,12 @@
+service_type,words,fk_grade,reading_ease,reading_time_min,count
+Banking,3088.8,16.6,21.4,13.0,5
+Delivery,4003.0,16.2,27.0,16.8,5
+Education,3421.3,14.3,32.5,14.4,3
+Government,1211.2,15.0,24.2,5.1,4
+Messaging,4652.0,12.8,41.6,19.5,2
+Shopping,3147.3,15.5,26.8,13.2,7
+Social Media,4907.0,13.9,37.3,20.6,9
+Streaming,6183.0,15.6,26.6,26.0,3
+Technology,5417.8,15.9,28.6,22.8,5
+Telecom,2922.0,16.5,21.4,12.3,3
+Transportation,5969.2,16.0,26.2,25.1,4
